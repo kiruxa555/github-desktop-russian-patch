@@ -1,5 +1,5 @@
 {
-  "patchVersion": "1.4.28",
+  "patchVersion": "1.4.29",
   "builds": [
     {
       "appDirectory": "app-3.7.0",
@@ -9,7 +9,7 @@
       },
       "patchedSha256": {
         "main": "B9ECDEE6F7930797039853990BE590A691980346EF47DE09B69E9003705A1FDC",
-        "renderer": "039A13D2E269F82F72D465804139A716032B0F1194024CEC55CD96B3CC9FDD5A"
+        "renderer": "BAD74B675ED5861D8808051D8A73CE7FC982E827FF1735FCF561CCA04103489D"
       },
       "operations": {
         "main": [
@@ -2076,6 +2076,11 @@
             "occurrences": 1
           },
           {
+            "needle": "\"Checking for updates…\"",
+            "replacement": "\"Проверка обновлений…\"",
+            "occurrences": 1
+          },
+          {
             "needle": "\"Fork this repository\"",
             "replacement": "\"Создать форк\"",
             "occurrences": 1
@@ -2203,6 +2208,11 @@
           {
             "needle": "\"Conflict resolution\"",
             "replacement": "\"Разрешение конфликтов\"",
+            "occurrences": 1
+          },
+          {
+            "needle": "\"Downloading update…\"",
+            "replacement": "\"Скачивание обновления…\"",
             "occurrences": 1
           },
           {
@@ -3426,6 +3436,11 @@
             "occurrences": 1
           },
           {
+            "needle": "\"Changes can be restored by retrieving them from the \",Of,\".\"",
+            "replacement": "\"Изменения можно восстановить из корзины.\"",
+            "occurrences": 1
+          },
+          {
             "needle": "label:\"Отменить коммит\",value:this.state.confirmUndoCommit",
             "replacement": "label:\"Отменой коммита\",value:this.state.confirmUndoCommit",
             "occurrences": 1
@@ -3726,7 +3741,7 @@
       },
       "patchedSha256": {
         "main": "9A401C84AE6D413EAC6328DFFB194FD8AE8DD3E4669ACADF00D6E0D80C67DA67",
-        "renderer": "A92B6F3577FF49F10DF2A69F0AFD2C78DA230598851DD978FFFE0ABBA8E7451B"
+        "renderer": "5FA18CFE8BFD8B35531C2A6160C1DEB9B847CC97502988A7F0FF75A633259F80"
       },
       "operations": {
         "main": [
@@ -5778,6 +5793,11 @@
             "occurrences": 1
           },
           {
+            "needle": "\"Checking for updates…\"",
+            "replacement": "\"Проверка обновлений…\"",
+            "occurrences": 1
+          },
+          {
             "needle": "\"Fork this repository\"",
             "replacement": "\"Создать форк\"",
             "occurrences": 1
@@ -5900,6 +5920,11 @@
           {
             "needle": "\"Conflict resolution\"",
             "replacement": "\"Разрешение конфликтов\"",
+            "occurrences": 1
+          },
+          {
+            "needle": "\"Downloading update…\"",
+            "replacement": "\"Скачивание обновления…\"",
             "occurrences": 1
           },
           {
@@ -7115,6 +7140,11 @@
           {
             "needle": "n.map(e=>N().createElement(\"option\",{key:e.name,value:e.name},e.name))",
             "replacement": "n.map(e=>N().createElement(\"option\",{key:e.name,value:e.name},\"None\"===e.name?\"Нет\":e.name))",
+            "occurrences": 1
+          },
+          {
+            "needle": "\"Changes can be restored by retrieving them from the \",af,\".\"",
+            "replacement": "\"Изменения можно восстановить из корзины.\"",
             "occurrences": 1
           },
           {
@@ -7418,7 +7448,7 @@
       },
       "patchedSha256": {
         "main": "9AAC4A14946B97526BCDCEABF4DED6E68695EE0F3A53A83AEAC185824170777B",
-        "renderer": "38D045E6AC27253FA5B30D44ABFBE899585E719BB14275B7F2159BA00AEEB65D"
+        "renderer": "211D916F392281F7D718F1F25C481FB6D83CE6ECBF422E99C3BC1E13997B0F3F"
       },
       "operations": {
         "main": [
@@ -9470,6 +9500,11 @@
             "occurrences": 1
           },
           {
+            "needle": "\"Checking for updates…\"",
+            "replacement": "\"Проверка обновлений…\"",
+            "occurrences": 1
+          },
+          {
             "needle": "\"Fork this repository\"",
             "replacement": "\"Создать форк\"",
             "occurrences": 1
@@ -9592,6 +9627,11 @@
           {
             "needle": "\"Conflict resolution\"",
             "replacement": "\"Разрешение конфликтов\"",
+            "occurrences": 1
+          },
+          {
+            "needle": "\"Downloading update…\"",
+            "replacement": "\"Скачивание обновления…\"",
             "occurrences": 1
           },
           {
@@ -10807,6 +10847,11 @@
           {
             "needle": "n.map(e=>N().createElement(\"option\",{key:e.name,value:e.name},e.name))",
             "replacement": "n.map(e=>N().createElement(\"option\",{key:e.name,value:e.name},\"None\"===e.name?\"Нет\":e.name))",
+            "occurrences": 1
+          },
+          {
+            "needle": "\"Changes can be restored by retrieving them from the \",af,\".\"",
+            "replacement": "\"Изменения можно восстановить из корзины.\"",
             "occurrences": 1
           },
           {
@@ -13168,6 +13213,11 @@
         "occurrences": 1
       },
       {
+        "needle": "\"Checking for updates…\"",
+        "replacement": "\"Проверка обновлений…\"",
+        "occurrences": 1
+      },
+      {
         "needle": "\"Fork this repository\"",
         "replacement": "\"Создать форк\"",
         "occurrences": 1
@@ -13295,6 +13345,11 @@
       {
         "needle": "\"Conflict resolution\"",
         "replacement": "\"Разрешение конфликтов\"",
+        "occurrences": 1
+      },
+      {
+        "needle": "\"Downloading update…\"",
+        "replacement": "\"Скачивание обновления…\"",
         "occurrences": 1
       },
       {
@@ -14515,6 +14570,11 @@
       {
         "needle": "n.map(e=>N().createElement(\"option\",{key:e.name,value:e.name},e.name))",
         "replacement": "n.map(e=>N().createElement(\"option\",{key:e.name,value:e.name},\"None\"===e.name?\"Нет\":e.name))",
+        "occurrences": 1
+      },
+      {
+        "needle": "\"Changes can be restored by retrieving them from the \",Of,\".\"",
+        "replacement": "\"Изменения можно восстановить из корзины.\"",
         "occurrences": 1
       },
       {
