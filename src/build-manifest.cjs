@@ -64,7 +64,7 @@ builds.sort((left, right) => {
 });
 
 const manifest = {
-  patchVersion: '1.4.29',
+  patchVersion: '1.4.32',
   builds,
   operations: builds[0].operations,
 };
